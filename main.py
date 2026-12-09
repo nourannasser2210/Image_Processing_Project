@@ -1,0 +1,1 @@
+print("Image Processing Project is running")
