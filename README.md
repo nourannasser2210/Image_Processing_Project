@@ -4,7 +4,9 @@ Image Studio is a Python desktop app for exploring digital image processing. It 
 
 ## GUI preview
 
-![Image Studio desktop interface showing the filter sidebar and the original image beside its Canny edge result](assets/gui-preview.png)
+<img width="1917" height="1021" alt="image" src="https://github.com/user-attachments/assets/d986922d-ccdc-4ee9-ac55-bc9c4e59dc3c" />
+<img width="1916" height="1020" alt="image" src="https://github.com/user-attachments/assets/bbaac5e1-deb1-402f-9e1a-a66c5ddce5db" />
+
 
 *The original image appears on the left, and the Canny edge result appears on the right.*
 
